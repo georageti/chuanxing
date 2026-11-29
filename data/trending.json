@@ -1,94 +1,94 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "repos": {
   "elementalsouls/Claude-BugHunter": {
-   "daily": 1608
+   "daily": 1367
   },
   "obra/superpowers": {
-   "daily": 922
+   "daily": 819
   },
   "HKUDS/CLI-Anything": {
-   "daily": 666
+   "daily": 561
   },
   "jingyaogong/minimind": {
-   "daily": 660
+   "daily": 395
   },
   "cursor/plugins": {
-   "daily": 243
+   "daily": 215
   },
   "firecrawl/firecrawl": {
-   "daily": 822
+   "daily": 717
   },
   "nginx/nginx": {
-   "daily": 146
+   "daily": 135
   },
   "openvinotoolkit/openvino": {
-   "daily": 151
+   "daily": 113
   },
   "cathrynlavery/diagram-design": {
-   "daily": 725
+   "daily": 495
   },
   "mvanhorn/last30days-skill": {
-   "daily": 675,
-   "weekly": 5072
+   "daily": 513,
+   "weekly": 5043
   },
   "google-labs-code/stitch-skills": {
-   "daily": 311,
-   "weekly": 2616
+   "daily": 293,
+   "weekly": 2587
   },
   "mjmirza/app-store-compliance": {
-   "daily": 530
+   "daily": 908
   },
   "Tracer-Cloud/opensre": {
-   "daily": 328
+   "daily": 272
   },
   "toeverything/AFFiNE": {
-   "daily": 474
+   "daily": 498
   },
   "XiaoYouChR/Ghost-Downloader-3": {
-   "daily": 836
+   "daily": 654
   },
   "zhouxiaoka/autoclip": {
-   "daily": 718
+   "daily": 513
   },
   "backnotprop/plannotator": {
-   "weekly": 1596
+   "weekly": 1487
   },
   "GoogleChrome/modern-web-guidance-src": {
-   "weekly": 2008
+   "weekly": 1866
   },
   "n8n-io/nod": {
-   "weekly": 1424
+   "weekly": 1695
   },
   "alibaba/open-code-review": {
-   "weekly": 2335
+   "weekly": 2117
   },
   "ChromeDevTools/chrome-devtools-mcp": {
-   "weekly": 1150
+   "weekly": 1105
   },
   "tradermonty/claude-trading-skills": {
-   "weekly": 1332
+   "weekly": 1279
   },
   "ag-ui-protocol/ag-ui": {
-   "weekly": 1185
+   "weekly": 1105
   },
   "meta/astryx": {
-   "weekly": 2306
+   "weekly": 2042
   },
   "pookjw/HermesEnabler": {
-   "weekly": 296
+   "weekly": 277
   },
   "we-promise/sure": {
-   "weekly": 1375
+   "weekly": 1285
   },
   "obsidianmd/obsidian-skills": {
-   "weekly": 950
+   "weekly": 1179
   },
   "dream-num/univer": {
-   "weekly": 1280
+   "weekly": 1163
   },
   "kajisho5/ffmpeg-skill": {
-   "weekly": 3169
+   "weekly": 3065
   }
  }
 }
