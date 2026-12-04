@@ -1,97 +1,75 @@
 {
  "date": "2026-12-04",
  "repos": {
-  "elementalsouls/Claude-BugHunter": {
-   "daily": 1418
+  "mattpocock/skills": {
+   "daily": 743
   },
-  "obra/superpowers": {
-   "daily": 906
+  "bitcoin/bitcoin": {
+   "daily": 47
   },
-  "HKUDS/CLI-Anything": {
-   "daily": 588
+  "thesysdev/openui": {
+   "daily": 222
   },
-  "jingyaogong/minimind": {
-   "daily": 512
+  "andrewyng/openworker": {
+   "daily": 291
+  },
+  "Universidade-Livre/ciencia-da-computacao": {
+   "daily": 58
+  },
+  "ravindu644/Droidspaces-OSS": {
+   "daily": 134
+  },
+  "Infisical/infisical": {
+   "daily": 102
   },
   "cursor/plugins": {
-   "daily": 287
-  },
-  "firecrawl/firecrawl": {
-   "daily": 969
-  },
-  "nginx/nginx": {
-   "daily": 119
-  },
-  "openvinotoolkit/openvino": {
-   "daily": 128
-  },
-  "cathrynlavery/diagram-design": {
-   "daily": 761
-  },
-  "mvanhorn/last30days-skill": {
-   "daily": 687,
-   "weekly": 4684
-  },
-  "google-labs-code/stitch-skills": {
-   "daily": 493,
-   "weekly": 2668
-  },
-  "mjmirza/app-store-compliance": {
-   "daily": 399
-  },
-  "Tracer-Cloud/opensre": {
-   "daily": 366
-  },
-  "toeverything/AFFiNE": {
-   "daily": 448
-  },
-  "XiaoYouChR/Ghost-Downloader-3": {
-   "daily": 834
-  },
-  "zhouxiaoka/autoclip": {
-   "daily": 702
-  },
-  "backnotprop/plannotator": {
-   "weekly": 1177
-  },
-  "GoogleChrome/modern-web-guidance-src": {
-   "weekly": 1420
-  },
-  "n8n-io/nod": {
-   "weekly": 2709
-  },
-  "alibaba/open-code-review": {
-   "weekly": 1678
+   "daily": 279,
+   "weekly": 1666
   },
   "ChromeDevTools/chrome-devtools-mcp": {
-   "weekly": 922
+   "daily": 156
   },
-  "tradermonty/claude-trading-skills": {
-   "weekly": 1076
+  "TauricResearch/TradingAgents": {
+   "daily": 212
   },
-  "ag-ui-protocol/ag-ui": {
-   "weekly": 808
+  "anthropics/formal-math": {
+   "weekly": 757
   },
-  "meta/astryx": {
-   "weekly": 1429
+  "p-e-w/heretic": {
+   "weekly": 2043
   },
-  "pookjw/HermesEnabler": {
-   "weekly": 251
+  "elementalsouls/Claude-BugHunter": {
+   "weekly": 10237
   },
-  "we-promise/sure": {
-   "weekly": 945
+  "zhouxiaoka/autoclip": {
+   "weekly": 4778
   },
-  "obsidianmd/obsidian-skills": {
-   "weekly": 2082
+  "mvanhorn/last30days-skill": {
+   "weekly": 4623
   },
-  "dream-num/univer": {
-   "weekly": 731
+  "VoltAgent/awesome-design-md": {
+   "weekly": 3096
   },
-  "kajisho5/ffmpeg-skill": {
-   "weekly": 2675
+  "cathrynlavery/diagram-design": {
+   "weekly": 4878
   },
-  "jiwoochris/artex-global": {
-   "weekly": 658
+  "HKUDS/CLI-Anything": {
+   "weekly": 4253
+  },
+  "obra/superpowers": {
+   "weekly": 6302
+  },
+  "google-labs-code/stitch-skills": {
+   "weekly": 2852
+  },
+  "stablyai/orca": {
+   "weekly": 14192
+  },
+  "toeverything/AFFiNE": {
+   "weekly": 3284
+  },
+  "yc-software/qm": {
+   "weekly": 436
   }
  }
 }
