@@ -1,75 +1,78 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "repos": {
   "mattpocock/skills": {
-   "daily": 743
+   "daily": 694
   },
   "bitcoin/bitcoin": {
-   "daily": 47
+   "daily": 49
   },
   "thesysdev/openui": {
-   "daily": 222
+   "daily": 231
   },
   "andrewyng/openworker": {
-   "daily": 291
+   "daily": 297
   },
   "Universidade-Livre/ciencia-da-computacao": {
-   "daily": 58
+   "daily": 59
   },
   "ravindu644/Droidspaces-OSS": {
-   "daily": 134
+   "daily": 135
+  },
+  "BitterSecurity/Decepticon": {
+   "daily": 28
   },
   "Infisical/infisical": {
-   "daily": 102
+   "daily": 66
   },
   "cursor/plugins": {
    "daily": 279,
-   "weekly": 1666
+   "weekly": 1667
   },
   "ChromeDevTools/chrome-devtools-mcp": {
-   "daily": 156
+   "daily": 158
   },
   "TauricResearch/TradingAgents": {
-   "daily": 212
+   "daily": 215
   },
   "anthropics/formal-math": {
-   "weekly": 757
+   "weekly": 761
   },
   "p-e-w/heretic": {
-   "weekly": 2043
+   "weekly": 2050
   },
   "elementalsouls/Claude-BugHunter": {
-   "weekly": 10237
+   "weekly": 9864
   },
   "zhouxiaoka/autoclip": {
-   "weekly": 4778
+   "weekly": 4676
   },
   "mvanhorn/last30days-skill": {
-   "weekly": 4623
+   "weekly": 4550
   },
   "VoltAgent/awesome-design-md": {
-   "weekly": 3096
+   "weekly": 3289
   },
   "cathrynlavery/diagram-design": {
-   "weekly": 4878
+   "weekly": 4880
   },
   "HKUDS/CLI-Anything": {
-   "weekly": 4253
+   "weekly": 4236
   },
   "obra/superpowers": {
-   "weekly": 6302
+   "weekly": 6175
   },
   "google-labs-code/stitch-skills": {
-   "weekly": 2852
+   "weekly": 2963
   },
   "stablyai/orca": {
-   "weekly": 14192
+   "weekly": 14211
   },
   "toeverything/AFFiNE": {
-   "weekly": 3284
+   "weekly": 3257
   },
   "yc-software/qm": {
-   "weekly": 436
+   "weekly": 440
   }
  }
 }
