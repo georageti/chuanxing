@@ -1,78 +1,80 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "repos": {
+  "Infisical/infisical": {
+   "daily": 499
+  },
+  "jundot/omlx": {
+   "daily": 81
+  },
+  "unslothai/unsloth": {
+   "daily": 181
+  },
   "mattpocock/skills": {
-   "daily": 694
+   "daily": 1125
   },
   "bitcoin/bitcoin": {
-   "daily": 49
+   "daily": 307
   },
-  "thesysdev/openui": {
-   "daily": 231
+  "Niko1221/Strata": {
+   "daily": 804
   },
-  "andrewyng/openworker": {
-   "daily": 297
-  },
-  "Universidade-Livre/ciencia-da-computacao": {
-   "daily": 59
-  },
-  "ravindu644/Droidspaces-OSS": {
-   "daily": 135
-  },
-  "BitterSecurity/Decepticon": {
-   "daily": 28
-  },
-  "Infisical/infisical": {
-   "daily": 66
+  "ggml-org/llama.cpp": {
+   "daily": 173
   },
   "cursor/plugins": {
-   "daily": 279,
-   "weekly": 1667
+   "daily": 274,
+   "weekly": 1728
+  },
+  "thesysdev/openui": {
+   "daily": 964,
+   "weekly": 2111
+  },
+  "Alishahryar1/free-claude-code": {
+   "daily": 397
+  },
+  "figma/mcp-server-guide": {
+   "daily": 14
   },
   "ChromeDevTools/chrome-devtools-mcp": {
-   "daily": 158
-  },
-  "TauricResearch/TradingAgents": {
-   "daily": 215
-  },
-  "anthropics/formal-math": {
-   "weekly": 761
-  },
-  "p-e-w/heretic": {
-   "weekly": 2050
-  },
-  "elementalsouls/Claude-BugHunter": {
-   "weekly": 9864
-  },
-  "zhouxiaoka/autoclip": {
-   "weekly": 4676
-  },
-  "mvanhorn/last30days-skill": {
-   "weekly": 4550
+   "daily": 345
   },
   "VoltAgent/awesome-design-md": {
-   "weekly": 3289
+   "daily": 1600,
+   "weekly": 4625
+  },
+  "ArnasDon/wacrm": {
+   "daily": 167
+  },
+  "anthropics/formal-math": {
+   "weekly": 864
+  },
+  "p-e-w/heretic": {
+   "weekly": 2158
+  },
+  "mvanhorn/last30days-skill": {
+   "weekly": 4425
+  },
+  "zhouxiaoka/autoclip": {
+   "weekly": 4478
   },
   "cathrynlavery/diagram-design": {
-   "weekly": 4880
-  },
-  "HKUDS/CLI-Anything": {
-   "weekly": 4236
-  },
-  "obra/superpowers": {
-   "weekly": 6175
-  },
-  "google-labs-code/stitch-skills": {
-   "weekly": 2963
+   "weekly": 4816
   },
   "stablyai/orca": {
-   "weekly": 14211
+   "weekly": 14537
   },
-  "toeverything/AFFiNE": {
-   "weekly": 3257
+  "obra/superpowers": {
+   "weekly": 5922
+  },
+  "google-labs-code/stitch-skills": {
+   "weekly": 2930
   },
   "yc-software/qm": {
-   "weekly": 440
+   "weekly": 530
+  },
+  "mjmirza/app-store-compliance": {
+   "weekly": 3008
   }
  }
 }
