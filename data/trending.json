@@ -1,80 +1,82 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "repos": {
-  "Infisical/infisical": {
-   "daily": 499
-  },
-  "jundot/omlx": {
-   "daily": 81
-  },
-  "unslothai/unsloth": {
-   "daily": 181
-  },
-  "mattpocock/skills": {
-   "daily": 1125
+  "Niko1221/Strata": {
+   "daily": 1170
   },
   "bitcoin/bitcoin": {
-   "daily": 307
+   "daily": 276,
+   "weekly": 724
   },
-  "Niko1221/Strata": {
-   "daily": 804
+  "andrewyng/openworker": {
+   "daily": 427
   },
-  "ggml-org/llama.cpp": {
-   "daily": 173
+  "jundot/omlx": {
+   "daily": 306
   },
-  "cursor/plugins": {
-   "daily": 274,
-   "weekly": 1728
+  "jesdga95/basalt": {
+   "daily": 304
   },
-  "thesysdev/openui": {
-   "daily": 964,
-   "weekly": 2111
-  },
-  "Alishahryar1/free-claude-code": {
-   "daily": 397
-  },
-  "figma/mcp-server-guide": {
-   "daily": 14
+  "Infisical/infisical": {
+   "daily": 702
   },
   "ChromeDevTools/chrome-devtools-mcp": {
-   "daily": 345
+   "daily": 405
   },
-  "VoltAgent/awesome-design-md": {
-   "daily": 1600,
-   "weekly": 4625
+  "RinDig/icm-architect": {
+   "daily": 2723
+  },
+  "unslothai/unsloth": {
+   "daily": 476
+  },
+  "thesysdev/openui": {
+   "daily": 1056,
+   "weekly": 3232
   },
   "ArnasDon/wacrm": {
-   "daily": 167
+   "daily": 357
+  },
+  "BitterSecurity/Decepticon": {
+   "daily": 73
   },
   "anthropics/formal-math": {
-   "weekly": 864
+   "weekly": 949
+  },
+  "VoltAgent/awesome-design-md": {
+   "weekly": 5939
   },
   "p-e-w/heretic": {
-   "weekly": 2158
+   "weekly": 2057
   },
   "mvanhorn/last30days-skill": {
-   "weekly": 4425
+   "weekly": 4233
   },
   "zhouxiaoka/autoclip": {
-   "weekly": 4478
-  },
-  "cathrynlavery/diagram-design": {
-   "weekly": 4816
+   "weekly": 4162
   },
   "stablyai/orca": {
-   "weekly": 14537
+   "weekly": 15240
+  },
+  "elementalsouls/Claude-BugHunter": {
+   "weekly": 7983
+  },
+  "kunkundi/crossdesk": {
+   "weekly": 2822
+  },
+  "cathrynlavery/diagram-design": {
+   "weekly": 4658
   },
   "obra/superpowers": {
-   "weekly": 5922
-  },
-  "google-labs-code/stitch-skills": {
-   "weekly": 2930
+   "weekly": 5642
   },
   "yc-software/qm": {
-   "weekly": 530
+   "weekly": 405
   },
-  "mjmirza/app-store-compliance": {
-   "weekly": 3008
+  "cursor/plugins": {
+   "weekly": 1798
+  },
+  "google-labs-code/stitch-skills": {
+   "weekly": 2853
   }
  }
 }
