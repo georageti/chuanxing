@@ -1,82 +1,91 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "repos": {
+  "RinDig/icm-architect": {
+   "daily": 1293
+  },
   "Niko1221/Strata": {
-   "daily": 1170
+   "daily": 2852
   },
   "bitcoin/bitcoin": {
-   "daily": 276,
-   "weekly": 724
-  },
-  "andrewyng/openworker": {
-   "daily": 427
-  },
-  "jundot/omlx": {
-   "daily": 306
-  },
-  "jesdga95/basalt": {
-   "daily": 304
-  },
-  "Infisical/infisical": {
-   "daily": 702
-  },
-  "ChromeDevTools/chrome-devtools-mcp": {
-   "daily": 405
-  },
-  "RinDig/icm-architect": {
-   "daily": 2723
-  },
-  "unslothai/unsloth": {
-   "daily": 476
+   "daily": 573
   },
   "thesysdev/openui": {
-   "daily": 1056,
-   "weekly": 3232
+   "daily": 1306,
+   "weekly": 4419
   },
-  "ArnasDon/wacrm": {
-   "daily": 357
+  "Infisical/infisical": {
+   "daily": 582
+  },
+  "jesdga95/basalt": {
+   "daily": 523,
+   "weekly": 1296
+  },
+  "magnitudedev/magnitude": {
+   "daily": 1026
+  },
+  "unslothai/unsloth": {
+   "daily": 483
+  },
+  "jundot/omlx": {
+   "daily": 305
+  },
+  "lukasz-madon/awesome-remote-job": {
+   "daily": 1780
+  },
+  "flectar/mail": {
+   "daily": 270
+  },
+  "jackwener/OpenCLI": {
+   "daily": 124
+  },
+  "ChromeDevTools/chrome-devtools-mcp": {
+   "daily": 432
+  },
+  "avelino/awesome-go": {
+   "daily": 219
+  },
+  "tt-a1i/archify": {
+   "daily": 712
   },
   "BitterSecurity/Decepticon": {
-   "daily": 73
+   "daily": 684
   },
   "anthropics/formal-math": {
-   "weekly": 949
+   "weekly": 1039
   },
   "VoltAgent/awesome-design-md": {
-   "weekly": 5939
-  },
-  "p-e-w/heretic": {
-   "weekly": 2057
-  },
-  "mvanhorn/last30days-skill": {
-   "weekly": 4233
-  },
-  "zhouxiaoka/autoclip": {
-   "weekly": 4162
+   "weekly": 6680
   },
   "stablyai/orca": {
-   "weekly": 15240
+   "weekly": 15894
   },
-  "elementalsouls/Claude-BugHunter": {
-   "weekly": 7983
+  "p-e-w/heretic": {
+   "weekly": 2245
   },
   "kunkundi/crossdesk": {
-   "weekly": 2822
+   "weekly": 2738
+  },
+  "zhouxiaoka/autoclip": {
+   "weekly": 3834
+  },
+  "mvanhorn/last30days-skill": {
+   "weekly": 3959
   },
   "cathrynlavery/diagram-design": {
-   "weekly": 4658
+   "weekly": 4403
   },
-  "obra/superpowers": {
-   "weekly": 5642
-  },
-  "yc-software/qm": {
-   "weekly": 405
+  "elementalsouls/Claude-BugHunter": {
+   "weekly": 6959
   },
   "cursor/plugins": {
-   "weekly": 1798
+   "weekly": 1750
   },
   "google-labs-code/stitch-skills": {
-   "weekly": 2853
+   "weekly": 2534
+  },
+  "obra/superpowers": {
+   "weekly": 5405
   }
  }
 }
