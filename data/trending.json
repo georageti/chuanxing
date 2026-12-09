@@ -1,91 +1,107 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "repos": {
-  "RinDig/icm-architect": {
-   "daily": 1293
-  },
-  "Niko1221/Strata": {
-   "daily": 2852
-  },
-  "bitcoin/bitcoin": {
-   "daily": 573
-  },
-  "thesysdev/openui": {
-   "daily": 1306,
-   "weekly": 4419
-  },
-  "Infisical/infisical": {
-   "daily": 582
-  },
-  "jesdga95/basalt": {
-   "daily": 523,
-   "weekly": 1296
-  },
-  "magnitudedev/magnitude": {
-   "daily": 1026
-  },
-  "unslothai/unsloth": {
-   "daily": 483
-  },
-  "jundot/omlx": {
-   "daily": 305
-  },
-  "lukasz-madon/awesome-remote-job": {
-   "daily": 1780
-  },
-  "flectar/mail": {
-   "daily": 270
-  },
-  "jackwener/OpenCLI": {
-   "daily": 124
-  },
   "ChromeDevTools/chrome-devtools-mcp": {
-   "daily": 432
+   "daily": 398
   },
-  "avelino/awesome-go": {
+  "helm/helm": {
+   "daily": 23
+  },
+  "RinDig/icm-architect": {
+   "daily": 1709
+  },
+  "ruvnet/ruflo": {
+   "daily": 129
+  },
+  "prettier/prettier": {
+   "daily": 19
+  },
+  "fluxcd/flux2": {
+   "daily": 13
+  },
+  "rohitg00/ai-engineering-from-scratch": {
    "daily": 219
   },
-  "tt-a1i/archify": {
-   "daily": 712
+  "thesysdev/openui": {
+   "daily": 1187
+  },
+  "elastic/elasticsearch": {
+   "daily": 18
+  },
+  "nodejs/node": {
+   "daily": 45
+  },
+  "magnitudedev/magnitude": {
+   "daily": 1409,
+   "weekly": 3172
   },
   "BitterSecurity/Decepticon": {
-   "daily": 684
+   "daily": 714
   },
-  "anthropics/formal-math": {
-   "weekly": 1039
+  "unslothai/unsloth": {
+   "daily": 465
+  },
+  "rancher/rancher": {
+   "daily": 14
+  },
+  "goharbor/harbor": {
+   "daily": 24
+  },
+  "zeux/meshoptimizer": {
+   "daily": 27
+  },
+  "jesdga95/basalt": {
+   "daily": 618,
+   "weekly": 1879
+  },
+  "prometheus/prometheus": {
+   "daily": 43
+  },
+  "grafana/loki": {
+   "daily": 29
+  },
+  "jackwener/OpenCLI": {
+   "daily": 575
+  },
+  "andrewyng/openworker": {
+   "daily": 247,
+   "weekly": 2300
   },
   "VoltAgent/awesome-design-md": {
-   "weekly": 6680
+   "weekly": 7273
   },
-  "stablyai/orca": {
-   "weekly": 15894
+  "anthropics/formal-math": {
+   "weekly": 804
   },
   "p-e-w/heretic": {
-   "weekly": 2245
+   "weekly": 1942
   },
-  "kunkundi/crossdesk": {
-   "weekly": 2738
+  "stablyai/orca": {
+   "weekly": 17137
   },
-  "zhouxiaoka/autoclip": {
-   "weekly": 3834
+  "bitcoin/bitcoin": {
+   "weekly": 1486
+  },
+  "jundot/omlx": {
+   "weekly": 1007
   },
   "mvanhorn/last30days-skill": {
-   "weekly": 3959
+   "weekly": 3692
   },
-  "cathrynlavery/diagram-design": {
-   "weekly": 4403
+  "kunkundi/crossdesk": {
+   "weekly": 2514
   },
-  "elementalsouls/Claude-BugHunter": {
-   "weekly": 6959
+  "zhouxiaoka/autoclip": {
+   "weekly": 3360
   },
   "cursor/plugins": {
-   "weekly": 1750
+   "weekly": 1782
   },
-  "google-labs-code/stitch-skills": {
-   "weekly": 2534
+  "cathrynlavery/diagram-design": {
+   "weekly": 3943
   },
-  "obra/superpowers": {
-   "weekly": 5405
+  "Infisical/infisical": {
+   "weekly": 2408
   }
  }
 }
