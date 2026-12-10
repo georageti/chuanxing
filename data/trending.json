@@ -1,107 +1,94 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "repos": {
-  "ChromeDevTools/chrome-devtools-mcp": {
-   "daily": 398
-  },
-  "helm/helm": {
-   "daily": 23
-  },
-  "RinDig/icm-architect": {
-   "daily": 1709
-  },
-  "ruvnet/ruflo": {
-   "daily": 129
-  },
-  "prettier/prettier": {
-   "daily": 19
-  },
-  "fluxcd/flux2": {
-   "daily": 13
-  },
-  "rohitg00/ai-engineering-from-scratch": {
-   "daily": 219
-  },
-  "thesysdev/openui": {
-   "daily": 1187
-  },
-  "elastic/elasticsearch": {
-   "daily": 18
-  },
-  "nodejs/node": {
-   "daily": 45
+  "langbot-app/LangBot": {
+   "daily": 845,
+   "weekly": 1119
   },
   "magnitudedev/magnitude": {
-   "daily": 1409,
-   "weekly": 3172
+   "daily": 1750,
+   "weekly": 4609
   },
-  "BitterSecurity/Decepticon": {
-   "daily": 714
+  "mksglu/context-mode": {
+   "daily": 438
   },
-  "unslothai/unsloth": {
-   "daily": 465
+  "forcedotcom/sf-skills": {
+   "daily": 4
   },
-  "rancher/rancher": {
-   "daily": 14
+  "NousResearch/hermes-agent": {
+   "daily": 376
   },
-  "goharbor/harbor": {
-   "daily": 24
+  "hindsightai/hindsight": {
+   "daily": 2236
   },
-  "zeux/meshoptimizer": {
-   "daily": 27
+  "XiaomingX/ai-money-maker-handbook": {
+   "daily": 1193
+  },
+  "zed-industries/gpui": {
+   "daily": 918
+  },
+  "koala73/worldmonitor": {
+   "daily": 104
+  },
+  "MiniMax-AI/minimax-code": {
+   "daily": 200
+  },
+  "elastic/elasticsearch": {
+   "daily": 233
+  },
+  "PurpleDoubleD/locally-uncensored": {
+   "daily": 1094
+  },
+  "thesysdev/openui": {
+   "weekly": 6157
   },
   "jesdga95/basalt": {
-   "daily": 618,
-   "weekly": 1879
-  },
-  "prometheus/prometheus": {
-   "daily": 43
-  },
-  "grafana/loki": {
-   "daily": 29
-  },
-  "jackwener/OpenCLI": {
-   "daily": 575
+   "weekly": 2308
   },
   "andrewyng/openworker": {
-   "daily": 247,
-   "weekly": 2300
+   "weekly": 2660
   },
   "VoltAgent/awesome-design-md": {
-   "weekly": 7273
+   "weekly": 7360
   },
-  "anthropics/formal-math": {
-   "weekly": 804
-  },
-  "p-e-w/heretic": {
-   "weekly": 1942
-  },
-  "stablyai/orca": {
-   "weekly": 17137
+  "Niko1221/Strata": {
+   "weekly": 8593
   },
   "bitcoin/bitcoin": {
-   "weekly": 1486
+   "weekly": 1541
+  },
+  "stablyai/orca": {
+   "weekly": 17969
   },
   "jundot/omlx": {
-   "weekly": 1007
-  },
-  "mvanhorn/last30days-skill": {
-   "weekly": 3692
-  },
-  "kunkundi/crossdesk": {
-   "weekly": 2514
-  },
-  "zhouxiaoka/autoclip": {
-   "weekly": 3360
-  },
-  "cursor/plugins": {
-   "weekly": 1782
-  },
-  "cathrynlavery/diagram-design": {
-   "weekly": 3943
+   "weekly": 1097
   },
   "Infisical/infisical": {
-   "weekly": 2408
+   "weekly": 2562
+  },
+  "laravel/rust": {
+   "weekly": 987
+  },
+  "laravel/rust-framework": {
+   "weekly": 366
+  },
+  "ArnasDon/wacrm": {
+   "weekly": 1118
+  },
+  "BitterSecurity/Decepticon": {
+   "weekly": 2642
+  },
+  "cursor/plugins": {
+   "weekly": 1758
+  },
+  "unslothai/unsloth": {
+   "weekly": 2189
+  },
+  "tt-a1i/archify": {
+   "weekly": 4378
+  },
+  "figma/mcp-server-guide": {
+   "weekly": 268
   }
  }
 }
