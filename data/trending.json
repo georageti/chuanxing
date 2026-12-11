@@ -1,94 +1,102 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "repos": {
-  "langbot-app/LangBot": {
-   "daily": 845,
-   "weekly": 1119
-  },
-  "magnitudedev/magnitude": {
-   "daily": 1750,
-   "weekly": 4609
-  },
   "mksglu/context-mode": {
-   "daily": 438
+   "daily": 469
   },
-  "forcedotcom/sf-skills": {
-   "daily": 4
+  "cloudflare/security-audit-skill": {
+   "daily": 453
   },
-  "NousResearch/hermes-agent": {
-   "daily": 376
-  },
-  "hindsightai/hindsight": {
-   "daily": 2236
-  },
-  "XiaomingX/ai-money-maker-handbook": {
-   "daily": 1193
-  },
-  "zed-industries/gpui": {
-   "daily": 918
+  "langbot-app/LangBot": {
+   "daily": 1555,
+   "weekly": 1916
   },
   "koala73/worldmonitor": {
-   "daily": 104
+   "daily": 673
+  },
+  "KKKKhazix/khazix-skills": {
+   "daily": 175
+  },
+  "hindsightai/hindsight": {
+   "daily": 1288
+  },
+  "forcedotcom/sf-skills": {
+   "daily": 213
   },
   "MiniMax-AI/minimax-code": {
-   "daily": 200
+   "daily": 413
   },
-  "elastic/elasticsearch": {
-   "daily": 233
+  "MervinPraison/PraisonAI": {
+   "daily": 24
   },
-  "PurpleDoubleD/locally-uncensored": {
-   "daily": 1094
+  "DietrichGebert/ponytail": {
+   "daily": 645
   },
-  "thesysdev/openui": {
-   "weekly": 6157
+  "weave-os/router": {
+   "daily": 65
+  },
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+   "daily": 12
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+   "daily": 1312
+  },
+  "zed-industries/gpui": {
+   "daily": 1078
+  },
+  "xtool-org/xtool": {
+   "daily": 531
+  },
+  "magnitudedev/magnitude": {
+   "weekly": 6347
   },
   "jesdga95/basalt": {
-   "weekly": 2308
+   "weekly": 2859
   },
-  "andrewyng/openworker": {
-   "weekly": 2660
-  },
-  "VoltAgent/awesome-design-md": {
-   "weekly": 7360
+  "thesysdev/openui": {
+   "weekly": 5893
   },
   "Niko1221/Strata": {
-   "weekly": 8593
+   "weekly": 9398
   },
-  "bitcoin/bitcoin": {
-   "weekly": 1541
+  "andrewyng/openworker": {
+   "weekly": 2909
   },
-  "stablyai/orca": {
-   "weekly": 17969
-  },
-  "jundot/omlx": {
-   "weekly": 1097
-  },
-  "Infisical/infisical": {
-   "weekly": 2562
-  },
-  "laravel/rust": {
-   "weekly": 987
-  },
-  "laravel/rust-framework": {
-   "weekly": 366
-  },
-  "ArnasDon/wacrm": {
-   "weekly": 1118
+  "VoltAgent/awesome-design-md": {
+   "weekly": 6790
   },
   "BitterSecurity/Decepticon": {
-   "weekly": 2642
+   "weekly": 3337
   },
-  "cursor/plugins": {
-   "weekly": 1758
+  "jundot/omlx": {
+   "weekly": 1179
+  },
+  "Infisical/infisical": {
+   "weekly": 2610
+  },
+  "ArnasDon/wacrm": {
+   "weekly": 1372
+  },
+  "stablyai/orca": {
+   "weekly": 18651
+  },
+  "bitcoin/bitcoin": {
+   "weekly": 1566
+  },
+  "jackwener/OpenCLI": {
+   "weekly": 1540
   },
   "unslothai/unsloth": {
-   "weekly": 2189
+   "weekly": 2496
   },
-  "tt-a1i/archify": {
-   "weekly": 4378
+  "ethanplusai/sellbird": {
+   "weekly": 2255
+  },
+  "dmtrKovalenko/fframes": {
+   "weekly": 1789
   },
   "figma/mcp-server-guide": {
-   "weekly": 268
+   "weekly": 304
   }
  }
 }
