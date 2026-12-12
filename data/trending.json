@@ -1,102 +1,86 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "repos": {
   "mksglu/context-mode": {
-   "daily": 469
-  },
-  "cloudflare/security-audit-skill": {
-   "daily": 453
-  },
-  "langbot-app/LangBot": {
-   "daily": 1555,
-   "weekly": 1916
-  },
-  "koala73/worldmonitor": {
-   "daily": 673
-  },
-  "KKKKhazix/khazix-skills": {
-   "daily": 175
-  },
-  "hindsightai/hindsight": {
-   "daily": 1288
-  },
-  "forcedotcom/sf-skills": {
-   "daily": 213
-  },
-  "MiniMax-AI/minimax-code": {
-   "daily": 413
-  },
-  "MervinPraison/PraisonAI": {
-   "daily": 24
-  },
-  "DietrichGebert/ponytail": {
-   "daily": 645
-  },
-  "weave-os/router": {
-   "daily": 65
-  },
-  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
-   "daily": 12
-  },
-  "XiaomingX/ai-money-maker-handbook": {
-   "daily": 1312
+   "daily": 1273,
+   "weekly": 1630
   },
   "zed-industries/gpui": {
-   "daily": 1078
+   "daily": 648
   },
-  "xtool-org/xtool": {
-   "daily": 531
+  "langbot-app/LangBot": {
+   "daily": 926,
+   "weekly": 3346
   },
-  "magnitudedev/magnitude": {
-   "weekly": 6347
+  "BaaRai/ARTEX": {
+   "daily": 1501
   },
-  "jesdga95/basalt": {
-   "weekly": 2859
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+   "daily": 108
   },
-  "thesysdev/openui": {
-   "weekly": 5893
+  "cloudflare/security-audit-skill": {
+   "daily": 1418
   },
-  "Niko1221/Strata": {
-   "weekly": 9398
-  },
-  "andrewyng/openworker": {
-   "weekly": 2909
-  },
-  "VoltAgent/awesome-design-md": {
-   "weekly": 6790
-  },
-  "BitterSecurity/Decepticon": {
-   "weekly": 3337
-  },
-  "jundot/omlx": {
-   "weekly": 1179
-  },
-  "Infisical/infisical": {
-   "weekly": 2610
-  },
-  "ArnasDon/wacrm": {
+  "koala73/worldmonitor": {
+   "daily": 608,
    "weekly": 1372
   },
+  "CopilotKit/OpenBot": {
+   "daily": 223
+  },
+  "NousResearch/hermes-agent": {
+   "daily": 336
+  },
+  "DietrichGebert/ponytail": {
+   "daily": 1110
+  },
+  "weave-os/router": {
+   "daily": 293
+  },
+  "twobirdsfly/Hentai-Park": {
+   "daily": 1638
+  },
+  "magnitudedev/magnitude": {
+   "weekly": 7587
+  },
+  "jesdga95/basalt": {
+   "weekly": 3232
+  },
+  "BitterSecurity/Decepticon": {
+   "weekly": 3748
+  },
+  "thesysdev/openui": {
+   "weekly": 5928
+  },
+  "Niko1221/Strata": {
+   "weekly": 9831
+  },
+  "andrewyng/openworker": {
+   "weekly": 2919
+  },
+  "Infisical/infisical": {
+   "weekly": 2684
+  },
   "stablyai/orca": {
-   "weekly": 18651
+   "weekly": 19578
   },
-  "bitcoin/bitcoin": {
-   "weekly": 1566
+  "jundot/omlx": {
+   "weekly": 1236
   },
-  "jackwener/OpenCLI": {
-   "weekly": 1540
+  "VoltAgent/awesome-design-md": {
+   "weekly": 6685
+  },
+  "PurpleDoubleD/locally-uncensored": {
+   "weekly": 3083
   },
   "unslothai/unsloth": {
-   "weekly": 2496
+   "weekly": 2539
   },
-  "ethanplusai/sellbird": {
-   "weekly": 2255
+  "bitcoin/bitcoin": {
+   "weekly": 1547
   },
-  "dmtrKovalenko/fframes": {
-   "weekly": 1789
-  },
-  "figma/mcp-server-guide": {
-   "weekly": 304
+  "ArnasDon/wacrm": {
+   "weekly": 1497
   }
  }
 }
