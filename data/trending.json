@@ -1,86 +1,86 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "repos": {
   "mksglu/context-mode": {
-   "daily": 1273,
-   "weekly": 1630
+   "daily": 1274,
+   "weekly": 2655
   },
   "zed-industries/gpui": {
-   "daily": 648
+   "daily": 649
   },
   "langbot-app/LangBot": {
-   "daily": 926,
-   "weekly": 3346
+   "daily": 927,
+   "weekly": 4248
   },
   "BaaRai/ARTEX": {
-   "daily": 1501
+   "daily": 1090
   },
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
    "daily": 108
   },
   "cloudflare/security-audit-skill": {
-   "daily": 1418
+   "daily": 1416
   },
   "koala73/worldmonitor": {
-   "daily": 608,
-   "weekly": 1372
+   "daily": 607,
+   "weekly": 1817
   },
   "CopilotKit/OpenBot": {
-   "daily": 223
+   "daily": 229
   },
   "NousResearch/hermes-agent": {
-   "daily": 336
+   "daily": 342
   },
   "DietrichGebert/ponytail": {
-   "daily": 1110
+   "daily": 1109
   },
   "weave-os/router": {
    "daily": 293
   },
   "twobirdsfly/Hentai-Park": {
-   "daily": 1638
+   "daily": 1618
   },
   "magnitudedev/magnitude": {
-   "weekly": 7587
+   "weekly": 8325
   },
   "jesdga95/basalt": {
-   "weekly": 3232
+   "weekly": 3362
   },
   "BitterSecurity/Decepticon": {
-   "weekly": 3748
+   "weekly": 3784
   },
   "thesysdev/openui": {
-   "weekly": 5928
+   "weekly": 5302
   },
   "Niko1221/Strata": {
-   "weekly": 9831
+   "weekly": 9798
   },
   "andrewyng/openworker": {
-   "weekly": 2919
+   "weekly": 2656
   },
   "Infisical/infisical": {
-   "weekly": 2684
+   "weekly": 2254
   },
   "stablyai/orca": {
-   "weekly": 19578
+   "weekly": 19818
   },
   "jundot/omlx": {
-   "weekly": 1236
+   "weekly": 1245
   },
   "VoltAgent/awesome-design-md": {
-   "weekly": 6685
+   "weekly": 5515
   },
   "PurpleDoubleD/locally-uncensored": {
-   "weekly": 3083
+   "weekly": 3177
   },
   "unslothai/unsloth": {
-   "weekly": 2539
+   "weekly": 2659
   },
   "bitcoin/bitcoin": {
-   "weekly": 1547
+   "weekly": 1291
   },
   "ArnasDon/wacrm": {
-   "weekly": 1497
+   "weekly": 1389
   }
  }
 }
