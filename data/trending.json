@@ -1,96 +1,83 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "repos": {
+  "BitterSecurity/Decepticon": {
+   "daily": 1689,
+   "weekly": 4770
+  },
   "heygen-com/hyperframes": {
-   "daily": 2731
-  },
-  "mksglu/context-mode": {
-   "daily": 1059,
-   "weekly": 3596
-  },
-  "abhinavxd/libredesk": {
-   "daily": 134
-  },
-  "horizon-rust/horizon": {
-   "daily": 87
-  },
-  "openai/skills": {
-   "daily": 99
-  },
-  "Alishahryar1/free-claude-code": {
-   "daily": 500
-  },
-  "twobirdsfly/Hentai-Park": {
-   "daily": 1646
-  },
-  "AlexsJones/llmfit": {
-   "daily": 202
-  },
-  "KeygraphHQ/shannon": {
-   "daily": 83
+   "daily": 3188
   },
   "NousResearch/hermes-agent": {
-   "daily": 576
+   "daily": 671,
+   "weekly": 3465
   },
-  "qbittorrent/qBittorrent": {
-   "daily": 40
+  "horizon-rust/horizon": {
+   "daily": 1215
   },
-  "openai/openai-cookbook": {
-   "daily": 70
+  "twobirdsfly/Hentai-Park": {
+   "daily": 2655
   },
-  "Genymobile/scrcpy": {
-   "daily": 165
+  "obra/superpowers": {
+   "daily": 589
+  },
+  "mksglu/context-mode": {
+   "daily": 970,
+   "weekly": 4998
+  },
+  "shiyu-coder/Kronos": {
+   "daily": 109
+  },
+  "mattpocock/skills": {
+   "daily": 904
+  },
+  "danieldaeschle/rusty-teams": {
+   "daily": 616
+  },
+  "openai/plugins": {
+   "daily": 232
   },
   "magnitudedev/magnitude": {
-   "weekly": 8800
+   "weekly": 8440
   },
   "langbot-app/LangBot": {
-   "weekly": 4981
-  },
-  "RinDig/icm-architect": {
-   "weekly": 5251
-  },
-  "BitterSecurity/Decepticon": {
-   "weekly": 3924
-  },
-  "jesdga95/basalt": {
-   "weekly": 3397
+   "weekly": 5089
   },
   "koala73/worldmonitor": {
-   "weekly": 2340
-  },
-  "stablyai/orca": {
-   "weekly": 19830
-  },
-  "Niko1221/Strata": {
-   "weekly": 9653
+   "weekly": 3140
   },
   "PurpleDoubleD/locally-uncensored": {
-   "weekly": 3362
+   "weekly": 3737
   },
-  "thesysdev/openui": {
-   "weekly": 4643
+  "RinDig/icm-architect": {
+   "weekly": 4326
   },
-  "unslothai/unsloth": {
-   "weekly": 2418
+  "stablyai/orca": {
+   "weekly": 20076
   },
-  "andrewyng/openworker": {
-   "weekly": 2385
+  "jesdga95/basalt": {
+   "weekly": 3262
   },
   "hindsightai/hindsight": {
-   "weekly": 7709
+   "weekly": 8313
+  },
+  "unslothai/unsloth": {
+   "weekly": 2133
   },
   "forcedotcom/sf-skills": {
-   "weekly": 404
+   "weekly": 412
+  },
+  "flectar/mail": {
+   "weekly": 1889
+  },
+  "DietrichGebert/ponytail": {
+   "weekly": 6790
+  },
+  "Niko1221/Strata": {
+   "weekly": 7858
   },
   "tt-a1i/archify": {
-   "weekly": 5253
-  },
-  "ethanplusai/sellbird": {
-   "weekly": 2271
-  },
-  "xtool-org/xtool": {
-   "weekly": 1582
+   "weekly": 5274
   }
  }
 }
