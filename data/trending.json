@@ -2,82 +2,82 @@
  "date": "2026-12-16",
  "repos": {
   "BitterSecurity/Decepticon": {
-   "daily": 1689,
-   "weekly": 4770
+   "daily": 1685,
+   "weekly": 5745
   },
   "heygen-com/hyperframes": {
-   "daily": 3188
+   "daily": 3193
   },
   "NousResearch/hermes-agent": {
-   "daily": 671,
-   "weekly": 3465
+   "daily": 672,
+   "weekly": 3788
   },
   "horizon-rust/horizon": {
-   "daily": 1215
+   "daily": 1216
   },
   "twobirdsfly/Hentai-Park": {
-   "daily": 2655
+   "daily": 2654
   },
   "obra/superpowers": {
-   "daily": 589
+   "daily": 588
   },
   "mksglu/context-mode": {
-   "daily": 970,
-   "weekly": 4998
+   "daily": 968,
+   "weekly": 5826
   },
   "shiyu-coder/Kronos": {
-   "daily": 109
+   "daily": 76
   },
   "mattpocock/skills": {
-   "daily": 904
+   "daily": 953
   },
   "danieldaeschle/rusty-teams": {
-   "daily": 616
+   "daily": 621
   },
   "openai/plugins": {
-   "daily": 232
+   "daily": 106
   },
   "magnitudedev/magnitude": {
-   "weekly": 8440
+   "weekly": 7804
   },
   "langbot-app/LangBot": {
-   "weekly": 5089
+   "weekly": 5036
   },
   "koala73/worldmonitor": {
-   "weekly": 3140
+   "weekly": 3337
   },
   "PurpleDoubleD/locally-uncensored": {
-   "weekly": 3737
+   "weekly": 3996
   },
   "RinDig/icm-architect": {
-   "weekly": 4326
+   "weekly": 3050
   },
   "stablyai/orca": {
-   "weekly": 20076
+   "weekly": 19879
   },
   "jesdga95/basalt": {
-   "weekly": 3262
+   "weekly": 2937
   },
   "hindsightai/hindsight": {
-   "weekly": 8313
+   "weekly": 8856
   },
   "unslothai/unsloth": {
-   "weekly": 2133
+   "weekly": 1846
   },
   "forcedotcom/sf-skills": {
-   "weekly": 412
+   "weekly": 446
   },
   "flectar/mail": {
-   "weekly": 1889
+   "weekly": 1251
   },
   "DietrichGebert/ponytail": {
-   "weekly": 6790
+   "weekly": 6805
   },
   "Niko1221/Strata": {
-   "weekly": 7858
+   "weekly": 6857
   },
   "tt-a1i/archify": {
-   "weekly": 5274
+   "weekly": 4680
   }
  }
 }
