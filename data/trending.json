@@ -1,83 +1,91 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "repos": {
-  "BitterSecurity/Decepticon": {
-   "daily": 1685,
-   "weekly": 5745
-  },
-  "heygen-com/hyperframes": {
-   "daily": 3193
-  },
-  "NousResearch/hermes-agent": {
-   "daily": 672,
-   "weekly": 3788
-  },
-  "horizon-rust/horizon": {
-   "daily": 1216
-  },
-  "twobirdsfly/Hentai-Park": {
-   "daily": 2654
-  },
-  "obra/superpowers": {
-   "daily": 588
-  },
-  "mksglu/context-mode": {
-   "daily": 968,
-   "weekly": 5826
-  },
-  "shiyu-coder/Kronos": {
-   "daily": 76
-  },
-  "mattpocock/skills": {
-   "daily": 953
+  "openai/plugins": {
+   "daily": 620,
+   "weekly": 907
   },
   "danieldaeschle/rusty-teams": {
-   "daily": 621
+   "daily": 825
   },
-  "openai/plugins": {
-   "daily": 106
+  "heygen-com/hyperframes": {
+   "daily": 2118
   },
-  "magnitudedev/magnitude": {
-   "weekly": 7804
+  "shanraisshan/claude-code-best-practice": {
+   "daily": 753
+  },
+  "mattpocock/skills": {
+   "daily": 1313
+  },
+  "BitterSecurity/Decepticon": {
+   "daily": 2614,
+   "weekly": 7756
+  },
+  "Zaneris/passenger": {
+   "daily": 523
+  },
+  "horizon-rust/horizon": {
+   "daily": 1040
+  },
+  "jamwithai/production-agentic-rag-course": {
+   "daily": 173
+  },
+  "vllm-project/vllm-ascend": {
+   "daily": 6
+  },
+  "aquasecurity/trivy": {
+   "daily": 48
+  },
+  "gofiber/fiber": {
+   "daily": 33
+  },
+  "mksglu/context-mode": {
+   "weekly": 6499
+  },
+  "twobirdsfly/Hentai-Park": {
+   "weekly": 12710
   },
   "langbot-app/LangBot": {
-   "weekly": 5036
+   "weekly": 5035
+  },
+  "MiniMax-AI/minimax-code": {
+   "weekly": 1071
+  },
+  "magnitudedev/magnitude": {
+   "weekly": 6972
   },
   "koala73/worldmonitor": {
-   "weekly": 3337
+   "weekly": 3507
   },
   "PurpleDoubleD/locally-uncensored": {
-   "weekly": 3996
-  },
-  "RinDig/icm-architect": {
-   "weekly": 3050
-  },
-  "stablyai/orca": {
-   "weekly": 19879
+   "weekly": 3813
   },
   "jesdga95/basalt": {
-   "weekly": 2937
+   "weekly": 2714
   },
-  "hindsightai/hindsight": {
-   "weekly": 8856
-  },
-  "unslothai/unsloth": {
-   "weekly": 1846
+  "KKKKhazix/khazix-skills": {
+   "weekly": 1082
   },
   "forcedotcom/sf-skills": {
-   "weekly": 446
+   "weekly": 483
   },
-  "flectar/mail": {
-   "weekly": 1251
+  "NousResearch/hermes-agent": {
+   "weekly": 4237
+  },
+  "stablyai/orca": {
+   "weekly": 19863
+  },
+  "hindsightai/hindsight": {
+   "weekly": 7890
+  },
+  "RinDig/icm-architect": {
+   "weekly": 2534
   },
   "DietrichGebert/ponytail": {
-   "weekly": 6805
+   "weekly": 7014
   },
-  "Niko1221/Strata": {
-   "weekly": 6857
-  },
-  "tt-a1i/archify": {
-   "weekly": 4680
+  "ArnasDon/wacrm": {
+   "weekly": 906
   }
  }
 }
