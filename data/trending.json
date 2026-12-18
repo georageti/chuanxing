@@ -1,91 +1,77 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "repos": {
   "openai/plugins": {
-   "daily": 620,
-   "weekly": 907
-  },
-  "danieldaeschle/rusty-teams": {
-   "daily": 825
-  },
-  "heygen-com/hyperframes": {
-   "daily": 2118
-  },
-  "shanraisshan/claude-code-best-practice": {
-   "daily": 753
+   "daily": 1248,
+   "weekly": 2209
   },
   "mattpocock/skills": {
-   "daily": 1313
+   "daily": 1347
   },
-  "BitterSecurity/Decepticon": {
-   "daily": 2614,
-   "weekly": 7756
+  "shanraisshan/claude-code-best-practice": {
+   "daily": 1265,
+   "weekly": 2256
   },
-  "Zaneris/passenger": {
-   "daily": 523
+  "google-gemini/gemini-skills": {
+   "daily": 265
   },
-  "horizon-rust/horizon": {
-   "daily": 1040
-  },
-  "jamwithai/production-agentic-rag-course": {
-   "daily": 173
-  },
-  "vllm-project/vllm-ascend": {
-   "daily": 6
-  },
-  "aquasecurity/trivy": {
-   "daily": 48
+  "danieldaeschle/rusty-teams": {
+   "daily": 670
   },
   "gofiber/fiber": {
-   "daily": 33
+   "daily": 385
   },
-  "mksglu/context-mode": {
-   "weekly": 6499
+  "commaai/openpilot": {
+   "daily": 218
+  },
+  "aquasecurity/trivy": {
+   "daily": 369
+  },
+  "Zaneris/passenger": {
+   "daily": 386
+  },
+  "BitterSecurity/Decepticon": {
+   "daily": 1419,
+   "weekly": 8324
+  },
+  "obra/superpowers": {
+   "daily": 571
   },
   "twobirdsfly/Hentai-Park": {
-   "weekly": 12710
+   "weekly": 13305
+  },
+  "mksglu/context-mode": {
+   "weekly": 6461
   },
   "langbot-app/LangBot": {
-   "weekly": 5035
-  },
-  "MiniMax-AI/minimax-code": {
-   "weekly": 1071
+   "weekly": 4378
   },
   "magnitudedev/magnitude": {
-   "weekly": 6972
+   "weekly": 5835
   },
   "koala73/worldmonitor": {
-   "weekly": 3507
+   "weekly": 3418
   },
-  "PurpleDoubleD/locally-uncensored": {
-   "weekly": 3813
-  },
-  "jesdga95/basalt": {
-   "weekly": 2714
+  "MiniMax-AI/minimax-code": {
+   "weekly": 940
   },
   "KKKKhazix/khazix-skills": {
-   "weekly": 1082
-  },
-  "forcedotcom/sf-skills": {
-   "weekly": 483
+   "weekly": 952
   },
   "NousResearch/hermes-agent": {
-   "weekly": 4237
+   "weekly": 4257
   },
-  "stablyai/orca": {
-   "weekly": 19863
+  "jesdga95/basalt": {
+   "weekly": 2461
   },
   "hindsightai/hindsight": {
-   "weekly": 7890
+   "weekly": 6103
   },
-  "RinDig/icm-architect": {
-   "weekly": 2534
+  "forcedotcom/sf-skills": {
+   "weekly": 506
   },
   "DietrichGebert/ponytail": {
-   "weekly": 7014
-  },
-  "ArnasDon/wacrm": {
-   "weekly": 906
+   "weekly": 7133
   }
  }
 }
