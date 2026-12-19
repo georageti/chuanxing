@@ -1,77 +1,86 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "repos": {
-  "openai/plugins": {
-   "daily": 1248,
-   "weekly": 2209
-  },
   "mattpocock/skills": {
-   "daily": 1347
+   "daily": 1243
   },
-  "shanraisshan/claude-code-best-practice": {
-   "daily": 1265,
-   "weekly": 2256
+  "Leonxlnx/cinetic": {
+   "daily": 677,
+   "weekly": 1599
+  },
+  "openai/plugins": {
+   "daily": 1136,
+   "weekly": 3250
+  },
+  "php/php-src": {
+   "daily": 24
   },
   "google-gemini/gemini-skills": {
-   "daily": 265
-  },
-  "danieldaeschle/rusty-teams": {
-   "daily": 670
-  },
-  "gofiber/fiber": {
-   "daily": 385
+   "daily": 718
   },
   "commaai/openpilot": {
-   "daily": 218
+   "daily": 719
   },
-  "aquasecurity/trivy": {
-   "daily": 369
-  },
-  "Zaneris/passenger": {
-   "daily": 386
-  },
-  "BitterSecurity/Decepticon": {
-   "daily": 1419,
-   "weekly": 8324
+  "shanraisshan/claude-code-best-practice": {
+   "daily": 1184,
+   "weekly": 3360
   },
   "obra/superpowers": {
-   "daily": 571
+   "daily": 712
+  },
+  "unitycatalog/unitycatalog": {
+   "daily": 68
+  },
+  "fastrepl/anarlog": {
+   "daily": 24
+  },
+  "aquasecurity/trivy": {
+   "daily": 323
+  },
+  "vllm-project/vllm-ascend": {
+   "daily": 22
+  },
+  "NVIDIA/physicsnemo": {
+   "daily": 38
+  },
+  "BitterSecurity/Decepticon": {
+   "weekly": 8898
   },
   "twobirdsfly/Hentai-Park": {
-   "weekly": 13305
+   "weekly": 12361
   },
   "mksglu/context-mode": {
-   "weekly": 6461
+   "weekly": 6346
   },
   "langbot-app/LangBot": {
-   "weekly": 4378
+   "weekly": 3197
+  },
+  "Ray-lea/Argus": {
+   "weekly": 11510
+  },
+  "zed-industries/gpui": {
+   "weekly": 2593
+  },
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+   "weekly": 293
   },
   "magnitudedev/magnitude": {
-   "weekly": 5835
+   "weekly": 4978
   },
   "koala73/worldmonitor": {
-   "weekly": 3418
-  },
-  "MiniMax-AI/minimax-code": {
-   "weekly": 940
-  },
-  "KKKKhazix/khazix-skills": {
-   "weekly": 952
+   "weekly": 2963
   },
   "NousResearch/hermes-agent": {
-   "weekly": 4257
+   "weekly": 3924
+  },
+  "shiyu-coder/Kronos": {
+   "weekly": 1406
   },
   "jesdga95/basalt": {
-   "weekly": 2461
+   "weekly": 2300
   },
-  "hindsightai/hindsight": {
-   "weekly": 6103
-  },
-  "forcedotcom/sf-skills": {
-   "weekly": 506
-  },
-  "DietrichGebert/ponytail": {
-   "weekly": 7133
+  "stablyai/orca": {
+   "weekly": 19242
   }
  }
 }
