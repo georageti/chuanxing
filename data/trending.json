@@ -1,93 +1,87 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "repos": {
   "google/GNM": {
-   "daily": 351
-  },
-  "Leonxlnx/cinetic": {
-   "daily": 1319
-  },
-  "sickn33/agentic-awesome-skills": {
-   "daily": 91
+   "daily": 1240
   },
   "HiveForensics-AI/knolo-core": {
-   "daily": 21
+   "daily": 327
   },
-  "mattpocock/skills": {
-   "daily": 1170
+  "Leonxlnx/cinetic": {
+   "daily": 1369,
+   "weekly": 4287
   },
-  "commaai/openpilot": {
-   "daily": 382
+  "ag-ui-protocol/ag-ui": {
+   "daily": 57
   },
-  "fastrepl/anarlog": {
-   "daily": 595
-  },
-  "NVIDIA/physicsnemo": {
-   "daily": 304
+  "1jehuang/jcode": {
+   "daily": 180
   },
   "antirez/ds4": {
-   "daily": 77
+   "daily": 202
   },
-  "0x4m4/hexstrike-ai": {
-   "daily": 299
+  "sickn33/agentic-awesome-skills": {
+   "daily": 613
   },
-  "seemoo-lab/openhaystack": {
-   "daily": 128
+  "google-research/harness2": {
+   "daily": 352
+  },
+  "SnailSploit/Claude-Red": {
+   "daily": 188
+  },
+  "fastrepl/anarlog": {
+   "daily": 533
   },
   "immich-app/immich": {
-   "daily": 165
+   "daily": 682
   },
-  "google-gemini/gemini-skills": {
-   "daily": 464,
-   "weekly": 1508
+  "openhackai/OpenHack": {
+   "daily": 511
   },
-  "HKUDS/Vibe-Trading": {
-   "daily": 78
+  "debpalash/VoiceStudio": {
+   "daily": 659
   },
   "BitterSecurity/Decepticon": {
-   "weekly": 9188
-  },
-  "twobirdsfly/Hentai-Park": {
-   "weekly": 11441
+   "weekly": 9491
   },
   "openai/plugins": {
-   "weekly": 3634
-  },
-  "mksglu/context-mode": {
-   "weekly": 5515
+   "weekly": 3746
   },
   "shanraisshan/claude-code-best-practice": {
-   "weekly": 4166
+   "weekly": 4495
+  },
+  "twobirdsfly/Hentai-Park": {
+   "weekly": 10070
   },
   "Ray-lea/Argus": {
-   "weekly": 11610
+   "weekly": 11319
   },
-  "langbot-app/LangBot": {
-   "weekly": 2531
+  "mksglu/context-mode": {
+   "weekly": 4725
+  },
+  "abhinavxd/libredesk": {
+   "weekly": 1662
+  },
+  "google-gemini/gemini-skills": {
+   "weekly": 2090
   },
   "magnitudedev/magnitude": {
-   "weekly": 4755
+   "weekly": 4510
   },
   "NousResearch/hermes-agent": {
-   "weekly": 3944
+   "weekly": 3706
+  },
+  "langbot-app/LangBot": {
+   "weekly": 1952
   },
   "shiyu-coder/Kronos": {
-   "weekly": 1443
+   "weekly": 1507
   },
-  "zed-industries/gpui": {
-   "weekly": 2226
+  "mattpocock/skills": {
+   "weekly": 7773
   },
   "stablyai/orca": {
-   "weekly": 19157
-  },
-  "DietrichGebert/ponytail": {
-   "weekly": 6668
-  },
-  "jesdga95/basalt": {
-   "weekly": 2194
-  },
-  "koala73/worldmonitor": {
-   "weekly": 2563
+   "weekly": 19558
   }
  }
 }
