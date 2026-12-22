@@ -1,87 +1,86 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "repos": {
-  "google/GNM": {
-   "daily": 1240
-  },
-  "HiveForensics-AI/knolo-core": {
-   "daily": 327
+  "sickn33/agentic-awesome-skills": {
+   "daily": 753
   },
   "Leonxlnx/cinetic": {
-   "daily": 1369,
-   "weekly": 4287
+   "daily": 1926,
+   "weekly": 6203
   },
-  "ag-ui-protocol/ag-ui": {
-   "daily": 57
-  },
-  "1jehuang/jcode": {
-   "daily": 180
-  },
-  "antirez/ds4": {
-   "daily": 202
-  },
-  "sickn33/agentic-awesome-skills": {
-   "daily": 613
-  },
-  "google-research/harness2": {
-   "daily": 352
-  },
-  "SnailSploit/Claude-Red": {
-   "daily": 188
-  },
-  "fastrepl/anarlog": {
-   "daily": 533
-  },
-  "immich-app/immich": {
-   "daily": 682
+  "google/GNM": {
+   "daily": 1839
   },
   "openhackai/OpenHack": {
-   "daily": 511
+   "daily": 1134
   },
   "debpalash/VoiceStudio": {
-   "daily": 659
+   "daily": 1640
+  },
+  "fastrepl/anarlog": {
+   "daily": 793,
+   "weekly": 2079
+  },
+  "HKUDS/Vibe-Trading": {
+   "daily": 311
+  },
+  "NVIDIA/garak": {
+   "daily": 678
+  },
+  "scenario-labs/skills": {
+   "daily": 115
+  },
+  "affaan-m/ECC": {
+   "daily": 616
+  },
+  "1jehuang/jcode": {
+   "daily": 442
+  },
+  "HuskerMinion/techo5": {
+   "daily": 159
+  },
+  "HiveForensics-AI/knolo-core": {
+   "daily": 471
+  },
+  "deepseek-ai/3FS": {
+   "daily": 396,
+   "weekly": 830
+  },
+  "ZhuLinsen/daily_stock_analysis": {
+   "daily": 137
+  },
+  "MengTo/Skills": {
+   "daily": 505
   },
   "BitterSecurity/Decepticon": {
-   "weekly": 9491
+   "weekly": 8514
   },
   "openai/plugins": {
-   "weekly": 3746
+   "weekly": 3891
   },
   "shanraisshan/claude-code-best-practice": {
-   "weekly": 4495
+   "weekly": 4857
   },
   "twobirdsfly/Hentai-Park": {
-   "weekly": 10070
+   "weekly": 9060
   },
   "Ray-lea/Argus": {
-   "weekly": 11319
-  },
-  "mksglu/context-mode": {
-   "weekly": 4725
-  },
-  "abhinavxd/libredesk": {
-   "weekly": 1662
+   "weekly": 11237
   },
   "google-gemini/gemini-skills": {
-   "weekly": 2090
-  },
-  "magnitudedev/magnitude": {
-   "weekly": 4510
-  },
-  "NousResearch/hermes-agent": {
-   "weekly": 3706
-  },
-  "langbot-app/LangBot": {
-   "weekly": 1952
-  },
-  "shiyu-coder/Kronos": {
-   "weekly": 1507
+   "weekly": 2247
   },
   "mattpocock/skills": {
-   "weekly": 7773
+   "weekly": 7815
   },
-  "stablyai/orca": {
-   "weekly": 19558
+  "magnitudedev/magnitude": {
+   "weekly": 4335
+  },
+  "NousResearch/hermes-agent": {
+   "weekly": 3412
+  },
+  "horizon-rust/horizon": {
+   "weekly": 3261
   }
  }
 }
