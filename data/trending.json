@@ -1,86 +1,106 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "repos": {
-  "sickn33/agentic-awesome-skills": {
-   "daily": 753
-  },
-  "Leonxlnx/cinetic": {
-   "daily": 1926,
-   "weekly": 6203
+  "NVIDIA/NOCA": {
+   "daily": 2518
   },
   "google/GNM": {
-   "daily": 1839
-  },
-  "openhackai/OpenHack": {
-   "daily": 1134
-  },
-  "debpalash/VoiceStudio": {
-   "daily": 1640
-  },
-  "fastrepl/anarlog": {
-   "daily": 793,
-   "weekly": 2079
-  },
-  "HKUDS/Vibe-Trading": {
-   "daily": 311
-  },
-  "NVIDIA/garak": {
-   "daily": 678
-  },
-  "scenario-labs/skills": {
-   "daily": 115
-  },
-  "affaan-m/ECC": {
-   "daily": 616
-  },
-  "1jehuang/jcode": {
-   "daily": 442
-  },
-  "HuskerMinion/techo5": {
-   "daily": 159
-  },
-  "HiveForensics-AI/knolo-core": {
-   "daily": 471
+   "daily": 2312
   },
   "deepseek-ai/3FS": {
-   "daily": 396,
-   "weekly": 830
+   "daily": 568,
+   "weekly": 1383
   },
-  "ZhuLinsen/daily_stock_analysis": {
-   "daily": 137
+  "kalil0321/reverse-api-engineer": {
+   "daily": 324
+  },
+  "google/skills": {
+   "daily": 117
+  },
+  "sickn33/agentic-awesome-skills": {
+   "daily": 828,
+   "weekly": 2515
+  },
+  "HKUDS/Vibe-Trading": {
+   "daily": 838,
+   "weekly": 2103
+  },
+  "NVIDIA/garak": {
+   "daily": 1025
+  },
+  "google-research/harness2": {
+   "daily": 510
+  },
+  "alibaba/open-code-review": {
+   "daily": 63
+  },
+  "openhackai/OpenHack": {
+   "daily": 1089
   },
   "MengTo/Skills": {
-   "daily": 505
+   "daily": 920
   },
-  "BitterSecurity/Decepticon": {
-   "weekly": 8514
+  "1jehuang/jcode": {
+   "daily": 338
+  },
+  "twbs/bootstrap": {
+   "daily": 22
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "daily": 432
+  },
+  "fastrepl/anarlog": {
+   "daily": 802,
+   "weekly": 2823
+  },
+  "earendil-works/pi": {
+   "daily": 321
+  },
+  "Jakubantalik/transitions.dev": {
+   "daily": 127
+  },
+  "vitejs/vite": {
+   "daily": 42
+  },
+  "Leonxlnx/cinetic": {
+   "daily": 1949,
+   "weekly": 8028
+  },
+  "hacksider/Deep-Live-Cam": {
+   "daily": 417
   },
   "openai/plugins": {
-   "weekly": 3891
+   "weekly": 3920
   },
   "shanraisshan/claude-code-best-practice": {
-   "weekly": 4857
+   "weekly": 5211
   },
-  "twobirdsfly/Hentai-Park": {
-   "weekly": 9060
+  "BitterSecurity/Decepticon": {
+   "weekly": 7614
+  },
+  "danieldaeschle/rusty-teams": {
+   "weekly": 2253
   },
   "Ray-lea/Argus": {
-   "weekly": 11237
+   "weekly": 11708
   },
   "google-gemini/gemini-skills": {
-   "weekly": 2247
+   "weekly": 2379
+  },
+  "twobirdsfly/Hentai-Park": {
+   "weekly": 7768
   },
   "mattpocock/skills": {
-   "weekly": 7815
+   "weekly": 7707
   },
-  "magnitudedev/magnitude": {
-   "weekly": 4335
-  },
-  "NousResearch/hermes-agent": {
-   "weekly": 3412
+  "commaai/openpilot": {
+   "weekly": 2160
   },
   "horizon-rust/horizon": {
-   "weekly": 3261
+   "weekly": 2217
+  },
+  "0x4m4/hexstrike-ai": {
+   "weekly": 1867
   }
  }
 }
