@@ -1,114 +1,100 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "repos": {
-  "mlflow/mlflow": {
-   "daily": 14
-  },
-  "pydantic/pydantic": {
-   "daily": 34
-  },
-  "apache/kafka": {
-   "daily": 17
-  },
-  "solidjs/solid": {
-   "daily": 1
-  },
-  "sveltejs/svelte": {
-   "daily": 24
-  },
-  "golang/go": {
-   "daily": 45
-  },
-  "dmlc/xgboost": {
-   "daily": 5
-  },
-  "vllm-project/vllm": {
-   "daily": 55
-  },
-  "n8n-io/n8n": {
-   "daily": 139
-  },
-  "electron/electron": {
-   "daily": 17
-  },
-  "eslint/eslint": {
-   "daily": 4
-  },
-  "ruvnet/RuView": {
-   "daily": 649
-  },
-  "gohugoio/hugo": {
-   "daily": 14
-  },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "daily": 1249
+   "daily": 1251
   },
-  "mongodb/mongo": {
-   "daily": 7
+  "google-gemini/demolab": {
+   "daily": 560
   },
-  "keycloak/keycloak": {
-   "daily": 23
-  },
-  "kalil0321/reverse-api-engineer": {
-   "daily": 851,
-   "weekly": 2748
+  "google/skills": {
+   "daily": 267
   },
   "NVIDIA/NOCA": {
-   "daily": 2957
+   "daily": 1669
   },
   "earendil-works/pi": {
-   "daily": 526
+   "daily": 422
   },
-  "appwrite/appwrite": {
-   "daily": 34
+  "stablyai/orca": {
+   "daily": 3035
   },
-  "alibaba/open-code-review": {
-   "daily": 414
-  },
-  "mrdoob/three.js": {
-   "daily": 150
-  },
-  "evanw/esbuild": {
-   "daily": 4
-  },
-  "Leonxlnx/cinetic": {
-   "weekly": 9219
-  },
-  "openai/plugins": {
-   "weekly": 3459
-  },
-  "shanraisshan/claude-code-best-practice": {
-   "weekly": 4733
-  },
-  "deepseek-ai/3FS": {
-   "weekly": 1847
-  },
-  "fastrepl/anarlog": {
+  "kalil0321/reverse-api-engineer": {
+   "daily": 986,
    "weekly": 3416
   },
-  "google-gemini/gemini-skills": {
-   "weekly": 2498
+  "f/prompts.chat": {
+   "daily": 127
   },
-  "BitterSecurity/Decepticon": {
-   "weekly": 5794
+  "hacksider/Deep-Live-Cam": {
+   "daily": 450
+  },
+  "alibaba/open-code-review": {
+   "daily": 444
+  },
+  "BerriAI/litellm": {
+   "daily": 75
+  },
+  "fastrepl/anarlog": {
+   "daily": 373,
+   "weekly": 3757
+  },
+  "anthropics/skills": {
+   "daily": 414
+  },
+  "pingdotgg/t3code": {
+   "daily": 1051
+  },
+  "anthropics/sandbox-runtime": {
+   "daily": 435
+  },
+  "pydantic/monty": {
+   "daily": 118
+  },
+  "Thysrael/Horizon": {
+   "daily": 361
+  },
+  "x119/OpenIHU": {
+   "daily": 37
+  },
+  "Leonxlnx/cinetic": {
+   "weekly": 9476
+  },
+  "deepseek-ai/3FS": {
+   "weekly": 2094
+  },
+  "shanraisshan/claude-code-best-practice": {
+   "weekly": 3798
+  },
+  "google-gemini/gemini-skills": {
+   "weekly": 2406
+  },
+  "openai/plugins": {
+   "weekly": 2416
   },
   "Ray-lea/Argus": {
-   "weekly": 11651
-  },
-  "commaai/openpilot": {
-   "weekly": 1937
+   "weekly": 11887
   },
   "HKUDS/Vibe-Trading": {
-   "weekly": 2785
+   "weekly": 3183
   },
   "sickn33/agentic-awesome-skills": {
-   "weekly": 2983
+   "weekly": 3231
   },
   "0x4m4/hexstrike-ai": {
-   "weekly": 2008
+   "weekly": 2115
   },
-  "mattpocock/skills": {
-   "weekly": 7195
+  "anomalyco/rune": {
+   "weekly": 3444
+  },
+  "commaai/openpilot": {
+   "weekly": 1845
+  },
+  "immich-app/immich": {
+   "weekly": 2210
+  },
+  "NVIDIA/garak": {
+   "weekly": 2487
   }
  }
 }
