@@ -1,91 +1,87 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "repos": {
   "Thysrael/Horizon": {
-   "daily": 1276,
-   "weekly": 2691
+   "daily": 1579,
+   "weekly": 4365
   },
   "0x0funky/agent-sprite-forge": {
-   "daily": 512
+   "daily": 770
   },
-  "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "daily": 1299
-  },
-  "google/or-tools": {
-   "daily": 207
-  },
-  "kalil0321/reverse-api-engineer": {
-   "daily": 1380,
-   "weekly": 6164
-  },
-  "anthropics/claude-code-action": {
-   "daily": 253
-  },
-  "thesysdev/openui": {
-   "daily": 938
-  },
-  "alibaba/open-code-review": {
-   "daily": 433
-  },
-  "google-gemini/demolab": {
-   "daily": 740
-  },
-  "future-agi/future-agi": {
-   "daily": 906
+  "Panniantong/Agent-Reach": {
+   "daily": 1913
   },
   "sergebulaev/linkedin-skills": {
-   "daily": 71
+   "daily": 675
   },
-  "meta/astryx": {
-   "daily": 183
-  },
-  "RxinnotRstar/Rxinns-video-museum": {
-   "daily": 930
+  "google/or-tools": {
+   "daily": 649
   },
   "opendatalab/MinerU": {
-   "daily": 71
+   "daily": 963
+  },
+  "google-gemini/demolab": {
+   "daily": 504
+  },
+  "openai/whisper": {
+   "daily": 204
+  },
+  "yushui2022/Moltskin-Browser": {
+   "daily": 227
+  },
+  "HeyPuter/everything": {
+   "daily": 1529
   },
   "agegr/pi-web": {
-   "daily": 157
+   "daily": 200
+  },
+  "lusor-ai/lusor": {
+   "daily": 58
+  },
+  "NVIDIA/warp": {
+   "daily": 230
   },
   "google/GNM": {
-   "weekly": 7764
+   "weekly": 6797
+  },
+  "openhackai/OpenHack": {
+   "weekly": 3707
   },
   "Leonxlnx/cinetic": {
-   "weekly": 8807
+   "weekly": 8024
   },
   "deepseek-ai/3FS": {
-   "weekly": 2021
+   "weekly": 2004
+  },
+  "kalil0321/reverse-api-engineer": {
+   "weekly": 7331
   },
   "fastrepl/anarlog": {
-   "weekly": 3827
-  },
-  "NVIDIA/garak": {
-   "weekly": 2811
-  },
-  "HKUDS/Vibe-Trading": {
-   "weekly": 3586
+   "weekly": 3474
   },
   "sickn33/agentic-awesome-skills": {
-   "weekly": 3392
+   "weekly": 2930
   },
-  "immich-app/immich": {
-   "weekly": 2331
-  },
-  "shanraisshan/claude-code-best-practice": {
-   "weekly": 2180
-  },
-  "Ray-lea/Argus": {
-   "weekly": 11333
-  },
-  "hacksider/Deep-Live-Cam": {
-   "weekly": 2782
+  "HKUDS/Vibe-Trading": {
+   "weekly": 3217
   },
   "mlflow/mlflow": {
-   "weekly": 1207
+   "weekly": 1320
+  },
+  "hacksider/Deep-Live-Cam": {
+   "weekly": 2940
+  },
+  "NVIDIA/garak": {
+   "weekly": 2921
+  },
+  "immich-app/immich": {
+   "weekly": 1863
+  },
+  "Ray-lea/Argus": {
+   "weekly": 11111
   },
   "Jakubantalik/transitions.dev": {
-   "weekly": 1165
+   "weekly": 1326
   }
  }
 }
