@@ -1,87 +1,85 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "repos": {
-  "Thysrael/Horizon": {
-   "daily": 1579,
-   "weekly": 4365
-  },
   "0x0funky/agent-sprite-forge": {
-   "daily": 770
+   "daily": 1492,
+   "weekly": 3153
   },
-  "Panniantong/Agent-Reach": {
-   "daily": 1913
+  "Thysrael/Horizon": {
+   "daily": 1853,
+   "weekly": 6163
   },
-  "sergebulaev/linkedin-skills": {
-   "daily": 675
+  "thisnick/agent-wechat": {
+   "daily": 841
   },
-  "google/or-tools": {
-   "daily": 649
-  },
-  "opendatalab/MinerU": {
-   "daily": 963
-  },
-  "google-gemini/demolab": {
-   "daily": 504
-  },
-  "openai/whisper": {
-   "daily": 204
-  },
-  "yushui2022/Moltskin-Browser": {
-   "daily": 227
-  },
-  "HeyPuter/everything": {
-   "daily": 1529
-  },
-  "agegr/pi-web": {
-   "daily": 200
-  },
-  "lusor-ai/lusor": {
-   "daily": 58
+  "BitterSecurity/Decepticon": {
+   "daily": 1546
   },
   "NVIDIA/warp": {
-   "daily": 230
+   "daily": 680
+  },
+  "lusor-ai/lusor": {
+   "daily": 920
+  },
+  "google/or-tools": {
+   "daily": 605
+  },
+  "yushui2022/Moltskin-Browser": {
+   "daily": 532
+  },
+  "Panniantong/Agent-Reach": {
+   "daily": 2232
+  },
+  "opendatalab/MinerU": {
+   "daily": 1071
+  },
+  "sergebulaev/linkedin-skills": {
+   "daily": 910
   },
   "google/GNM": {
-   "weekly": 6797
-  },
-  "openhackai/OpenHack": {
-   "weekly": 3707
-  },
-  "Leonxlnx/cinetic": {
-   "weekly": 8024
-  },
-  "deepseek-ai/3FS": {
-   "weekly": 2004
+   "weekly": 5340
   },
   "kalil0321/reverse-api-engineer": {
-   "weekly": 7331
+   "weekly": 7825
+  },
+  "Leonxlnx/cinetic": {
+   "weekly": 6968
+  },
+  "deepseek-ai/3FS": {
+   "weekly": 1672
+  },
+  "openhackai/OpenHack": {
+   "weekly": 2828
   },
   "fastrepl/anarlog": {
-   "weekly": 3474
-  },
-  "sickn33/agentic-awesome-skills": {
-   "weekly": 2930
+   "weekly": 2923
   },
   "HKUDS/Vibe-Trading": {
-   "weekly": 3217
-  },
-  "mlflow/mlflow": {
-   "weekly": 1320
+   "weekly": 3228
   },
   "hacksider/Deep-Live-Cam": {
-   "weekly": 2940
+   "weekly": 2978
   },
-  "NVIDIA/garak": {
-   "weekly": 2921
-  },
-  "immich-app/immich": {
-   "weekly": 1863
-  },
-  "Ray-lea/Argus": {
-   "weekly": 11111
+  "mlflow/mlflow": {
+   "weekly": 1426
   },
   "Jakubantalik/transitions.dev": {
-   "weekly": 1326
+   "weekly": 1405
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "weekly": 8272
+  },
+  "sickn33/agentic-awesome-skills": {
+   "weekly": 2473
+  },
+  "NVIDIA/garak": {
+   "weekly": 2314
+  },
+  "Gamer92000/echo-dot-assist": {
+   "weekly": 1556
+  },
+  "Ray-lea/Argus": {
+   "weekly": 10904
   }
  }
 }
