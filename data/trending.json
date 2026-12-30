@@ -1,85 +1,84 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "repos": {
   "0x0funky/agent-sprite-forge": {
-   "daily": 1492,
-   "weekly": 3153
-  },
-  "Thysrael/Horizon": {
-   "daily": 1853,
-   "weekly": 6163
-  },
-  "thisnick/agent-wechat": {
-   "daily": 841
+   "daily": 2086,
+   "weekly": 5225
   },
   "BitterSecurity/Decepticon": {
-   "daily": 1546
+   "daily": 2508,
+   "weekly": 7201
   },
-  "NVIDIA/warp": {
-   "daily": 680
+  "Thysrael/Horizon": {
+   "daily": 1197,
+   "weekly": 7285
   },
-  "lusor-ai/lusor": {
-   "daily": 920
+  "thisnick/agent-wechat": {
+   "daily": 1877
   },
-  "google/or-tools": {
-   "daily": 605
+  "shinyobjectz/raea": {
+   "daily": 295
   },
-  "yushui2022/Moltskin-Browser": {
-   "daily": 532
+  "infiniflow/ragflow": {
+   "daily": 280
   },
   "Panniantong/Agent-Reach": {
-   "daily": 2232
+   "daily": 1676,
+   "weekly": 6938
   },
-  "opendatalab/MinerU": {
-   "daily": 1071
+  "mattpocock/skills": {
+   "daily": 1134
   },
-  "sergebulaev/linkedin-skills": {
-   "daily": 910
+  "pbakaus/impeccable": {
+   "daily": 561
   },
-  "google/GNM": {
-   "weekly": 5340
+  "HeyPuter/everything": {
+   "daily": 692
+  },
+  "NousResearch/hermes-agent": {
+   "daily": 390
+  },
+  "NVIDIA/NOCA": {
+   "weekly": 7007
   },
   "kalil0321/reverse-api-engineer": {
-   "weekly": 7825
-  },
-  "Leonxlnx/cinetic": {
-   "weekly": 6968
-  },
-  "deepseek-ai/3FS": {
-   "weekly": 1672
-  },
-  "openhackai/OpenHack": {
-   "weekly": 2828
-  },
-  "fastrepl/anarlog": {
-   "weekly": 2923
-  },
-  "HKUDS/Vibe-Trading": {
-   "weekly": 3228
+   "weekly": 8120
   },
   "hacksider/Deep-Live-Cam": {
-   "weekly": 2978
+   "weekly": 2906
   },
-  "mlflow/mlflow": {
-   "weekly": 1426
+  "Leonxlnx/cinetic": {
+   "weekly": 5743
   },
-  "Jakubantalik/transitions.dev": {
-   "weekly": 1405
+  "google/GNM": {
+   "weekly": 3589
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "weekly": 8272
+   "weekly": 8920
   },
-  "sickn33/agentic-awesome-skills": {
-   "weekly": 2473
+  "mlflow/mlflow": {
+   "weekly": 1505
   },
-  "NVIDIA/garak": {
-   "weekly": 2314
+  "fastrepl/anarlog": {
+   "weekly": 2379
   },
   "Gamer92000/echo-dot-assist": {
-   "weekly": 1556
+   "weekly": 1641
   },
-  "Ray-lea/Argus": {
-   "weekly": 10904
+  "sergebulaev/linkedin-skills": {
+   "weekly": 2594
+  },
+  "HKUDS/Vibe-Trading": {
+   "weekly": 2686
+  },
+  "anthropics/sandbox-runtime": {
+   "weekly": 1075
+  },
+  "google/or-tools": {
+   "weekly": 2132
+  },
+  "opendatalab/MinerU": {
+   "weekly": 3455
   }
  }
 }
