@@ -1,84 +1,86 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "repos": {
+  "cursor/plugins": {
+   "daily": 2574
+  },
   "0x0funky/agent-sprite-forge": {
-   "daily": 2086,
-   "weekly": 5225
-  },
-  "BitterSecurity/Decepticon": {
-   "daily": 2508,
-   "weekly": 7201
-  },
-  "Thysrael/Horizon": {
-   "daily": 1197,
-   "weekly": 7285
-  },
-  "thisnick/agent-wechat": {
-   "daily": 1877
-  },
-  "shinyobjectz/raea": {
-   "daily": 295
-  },
-  "infiniflow/ragflow": {
-   "daily": 280
-  },
-  "Panniantong/Agent-Reach": {
-   "daily": 1676,
-   "weekly": 6938
+   "daily": 2326,
+   "weekly": 7338
   },
   "mattpocock/skills": {
-   "daily": 1134
+   "daily": 1689
+  },
+  "OpenBMB/VoxCPM": {
+   "daily": 495
   },
   "pbakaus/impeccable": {
-   "daily": 561
+   "daily": 1065
   },
-  "HeyPuter/everything": {
-   "daily": 692
+  "BitterSecurity/Decepticon": {
+   "daily": 2052,
+   "weekly": 8483
   },
-  "NousResearch/hermes-agent": {
-   "daily": 390
+  "infiniflow/ragflow": {
+   "daily": 635
   },
-  "NVIDIA/NOCA": {
-   "weekly": 7007
+  "thisnick/agent-wechat": {
+   "daily": 1024
   },
-  "kalil0321/reverse-api-engineer": {
-   "weekly": 8120
-  },
-  "hacksider/Deep-Live-Cam": {
-   "weekly": 2906
-  },
-  "Leonxlnx/cinetic": {
-   "weekly": 5743
-  },
-  "google/GNM": {
-   "weekly": 3589
-  },
-  "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "weekly": 8920
-  },
-  "mlflow/mlflow": {
-   "weekly": 1505
-  },
-  "fastrepl/anarlog": {
-   "weekly": 2379
-  },
-  "Gamer92000/echo-dot-assist": {
-   "weekly": 1641
-  },
-  "sergebulaev/linkedin-skills": {
-   "weekly": 2594
-  },
-  "HKUDS/Vibe-Trading": {
-   "weekly": 2686
-  },
-  "anthropics/sandbox-runtime": {
-   "weekly": 1075
-  },
-  "google/or-tools": {
-   "weekly": 2132
+  "coreyhaines31/marketingskills": {
+   "daily": 313
   },
   "opendatalab/MinerU": {
-   "weekly": 3455
+   "daily": 403,
+   "weekly": 3770
+  },
+  "firecrawl/firecrawl": {
+   "daily": 515
+  },
+  "obra/superpowers": {
+   "daily": 541
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+   "daily": 1170
+  },
+  "yushui2022/Moltskin-Browser": {
+   "daily": 520
+  },
+  "NousResearch/hermes-agent": {
+   "daily": 776
+  },
+  "togg53192-cmd/jailbreaks": {
+   "daily": 1164
+  },
+  "Thysrael/Horizon": {
+   "weekly": 8288
+  },
+  "kalil0321/reverse-api-engineer": {
+   "weekly": 7506
+  },
+  "NVIDIA/NOCA": {
+   "weekly": 4788
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "weekly": 8594
+  },
+  "Panniantong/Agent-Reach": {
+   "weekly": 8092
+  },
+  "sergebulaev/linkedin-skills": {
+   "weekly": 2790
+  },
+  "hacksider/Deep-Live-Cam": {
+   "weekly": 2399
+  },
+  "anhao/ai-pose-gallery-zh": {
+   "weekly": 2377
+  },
+  "Gamer92000/echo-dot-assist": {
+   "weekly": 1662
+  },
+  "Leonxlnx/cinetic": {
+   "weekly": 5078
   }
  }
 }
