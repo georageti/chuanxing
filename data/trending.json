@@ -1,86 +1,74 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "repos": {
-  "cursor/plugins": {
-   "daily": 2574
-  },
   "0x0funky/agent-sprite-forge": {
-   "daily": 2326,
-   "weekly": 7338
+   "daily": 1260,
+   "weekly": 8531
   },
   "mattpocock/skills": {
-   "daily": 1689
+   "daily": 1489
   },
-  "OpenBMB/VoxCPM": {
-   "daily": 495
-  },
-  "pbakaus/impeccable": {
-   "daily": 1065
-  },
-  "BitterSecurity/Decepticon": {
-   "daily": 2052,
-   "weekly": 8483
-  },
-  "infiniflow/ragflow": {
-   "daily": 635
-  },
-  "thisnick/agent-wechat": {
-   "daily": 1024
-  },
-  "coreyhaines31/marketingskills": {
-   "daily": 313
+  "KeygraphHQ/shannon": {
+   "daily": 207
   },
   "opendatalab/MinerU": {
-   "daily": 403,
-   "weekly": 3770
+   "daily": 968,
+   "weekly": 4706
+  },
+  "soxoj/maigret": {
+   "daily": 152
   },
   "firecrawl/firecrawl": {
-   "daily": 515
+   "daily": 1189
   },
-  "obra/superpowers": {
-   "daily": 541
+  "shinyobjectz/raea": {
+   "daily": 318,
+   "weekly": 2488
+  },
+  "hatchet-dev/hatchet": {
+   "daily": 35
+  },
+  "bytedance/deer-flow": {
+   "daily": 376
   },
   "physicsdolphin/nv-uefi-unlocker": {
-   "daily": 1170
+   "daily": 1774
   },
-  "yushui2022/Moltskin-Browser": {
-   "daily": 520
-  },
-  "NousResearch/hermes-agent": {
-   "daily": 776
-  },
-  "togg53192-cmd/jailbreaks": {
-   "daily": 1164
+  "OpenBMB/MiniCPM-o": {
+   "daily": 213
   },
   "Thysrael/Horizon": {
-   "weekly": 8288
+   "weekly": 8402
   },
   "kalil0321/reverse-api-engineer": {
-   "weekly": 7506
-  },
-  "NVIDIA/NOCA": {
-   "weekly": 4788
-  },
-  "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "weekly": 8594
+   "weekly": 7424
   },
   "Panniantong/Agent-Reach": {
-   "weekly": 8092
+   "weekly": 8475
   },
-  "sergebulaev/linkedin-skills": {
-   "weekly": 2790
+  "BitterSecurity/Decepticon": {
+   "weekly": 9499
   },
-  "hacksider/Deep-Live-Cam": {
-   "weekly": 2399
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "weekly": 8164
   },
   "anhao/ai-pose-gallery-zh": {
-   "weekly": 2377
+   "weekly": 2643
+  },
+  "sergebulaev/linkedin-skills": {
+   "weekly": 2947
   },
   "Gamer92000/echo-dot-assist": {
-   "weekly": 1662
+   "weekly": 1532
+  },
+  "google/or-tools": {
+   "weekly": 2299
+  },
+  "ccch1mneyyy/dsh-Go": {
+   "weekly": 13294
   },
   "Leonxlnx/cinetic": {
-   "weekly": 5078
+   "weekly": 4689
   }
  }
 }
