@@ -1,74 +1,92 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "repos": {
-  "0x0funky/agent-sprite-forge": {
-   "daily": 1260,
-   "weekly": 8531
+  "physicsdolphin/nv-uefi-unlocker": {
+   "daily": 1564
   },
   "mattpocock/skills": {
-   "daily": 1489
-  },
-  "KeygraphHQ/shannon": {
-   "daily": 207
-  },
-  "opendatalab/MinerU": {
-   "daily": 968,
-   "weekly": 4706
-  },
-  "soxoj/maigret": {
-   "daily": 152
+   "daily": 1051
   },
   "firecrawl/firecrawl": {
-   "daily": 1189
+   "daily": 909
   },
-  "shinyobjectz/raea": {
-   "daily": 318,
-   "weekly": 2488
+  "t8y2/motty": {
+   "daily": 124
   },
-  "hatchet-dev/hatchet": {
-   "daily": 35
-  },
-  "bytedance/deer-flow": {
-   "daily": 376
-  },
-  "physicsdolphin/nv-uefi-unlocker": {
-   "daily": 1774
+  "AlexsJones/llmfit": {
+   "daily": 45
   },
   "OpenBMB/MiniCPM-o": {
-   "daily": 213
+   "daily": 362
+  },
+  "KeygraphHQ/shannon": {
+   "daily": 444
+  },
+  "soxoj/maigret": {
+   "daily": 684
+  },
+  "google/osv-scanner": {
+   "daily": 144
+  },
+  "LadybirdBrowser/ladybird": {
+   "daily": 161
+  },
+  "unslothai/unsloth": {
+   "daily": 200
+  },
+  "huggingface/speech-to-speech": {
+   "daily": 195
+  },
+  "hatchet-dev/hatchet": {
+   "daily": 309
+  },
+  "NVIDIA/SkillEvaluator": {
+   "daily": 177
+  },
+  "DavidHDev/react-bits": {
+   "daily": 397
+  },
+  "0x0funky/agent-sprite-forge": {
+   "weekly": 9273
   },
   "Thysrael/Horizon": {
-   "weekly": 8402
+   "weekly": 7767
+  },
+  "opendatalab/MinerU": {
+   "weekly": 5320
   },
   "kalil0321/reverse-api-engineer": {
-   "weekly": 7424
-  },
-  "Panniantong/Agent-Reach": {
-   "weekly": 8475
+   "weekly": 7012
   },
   "BitterSecurity/Decepticon": {
-   "weekly": 9499
+   "weekly": 9949
   },
-  "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "weekly": 8164
+  "Panniantong/Agent-Reach": {
+   "weekly": 8655
   },
   "anhao/ai-pose-gallery-zh": {
-   "weekly": 2643
+   "weekly": 2851
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "weekly": 6816
+  },
+  "shinyobjectz/raea": {
+   "weekly": 3557
   },
   "sergebulaev/linkedin-skills": {
-   "weekly": 2947
+   "weekly": 3072
+  },
+  "OpenBMB/VoxCPM": {
+   "weekly": 2621
+  },
+  "bytedance/deer-flow": {
+   "weekly": 1784
   },
   "Gamer92000/echo-dot-assist": {
-   "weekly": 1532
+   "weekly": 1356
   },
-  "google/or-tools": {
-   "weekly": 2299
-  },
-  "ccch1mneyyy/dsh-Go": {
-   "weekly": 13294
-  },
-  "Leonxlnx/cinetic": {
-   "weekly": 4689
+  "NVIDIA/warp": {
+   "weekly": 1550
   }
  }
 }
